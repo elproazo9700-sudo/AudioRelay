@@ -1,9 +1,0 @@
-    Checking virtual-microphone v0.1.0 (C:\Users\Lokomatus\My project\virtual-microphone)
-error[E0425]: cannot find function `run_audio_pipeline` in this scope
-  --> src\main.rs:95:17
-   |
-95 |                 run_audio_pipeline(config, Arc::clone(&running), volume_percent)
-   |                 ^^^^^^^^^^^^^^^^^^ not found in this scope
-
-For more information about this error, try `rustc --explain E0425`.
-error: could not compile `virtual-microphone` (bin "virtual-microphone") due to 1 previous error
