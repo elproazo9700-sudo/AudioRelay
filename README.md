@@ -7,7 +7,7 @@ A Windows desktop mixer that captures only explicitly enabled PC applications an
 - Windows 10 version 2004 or later
 - Rust toolchain with the MSVC Windows target
 
-
+THE APP CAN TRIGGER WINDOWS DEFENDER WHEN DOWNLOADING THE VB CABLE, IT IS COMPLETELY SAFE AND YOU HAVE TO LET IT IN THE DEFENDER
 ## Build and run
 
 From this directory, run:
@@ -35,4 +35,10 @@ To avoid hearing a direct headphone copy plus the delayed cable-monitor copy, se
 If VB-CABLE is missing, click **Download and Install VB-CABLE**. The app downloads the driver package from VB-Audio's official download host to `%LOCALAPPDATA%\VirtualMicrophone\VB-CABLE`, extracts it, verifies the setup executable's Authenticode signature, and requests administrator approval to launch the vendor's installer. Review the vendor's license and installation prompts; restart Windows if requested, then refresh the device list. The driver is installed by VB-Audio's signed setup program, not silently by this app.
 
 Checked apps are saved by executable name and apply to matching active audio sessions. The app list is populated from currently running processes; refresh it after launching an app you want to include. The application runs as a Windows GUI program without opening a console window. Device enumeration runs on its own COM-initialized worker thread.
+
+
+
 ALL OF THIS WAS MADE WITH COPILOT
+
+
+courtesy of unuseful cheater
